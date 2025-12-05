@@ -1,0 +1,35 @@
+.footer{
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #797979;
+    padding: 15px 0;
+    
+
+}
+
+.footer ul li{
+    list-style: none;
+    display: inline-block;
+    margin-left: 20px ;
+}
+
+
+/*------media query-----*/
+/* MOBILE FIX */
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;   /* Stack items */
+    text-align: center;
+    gap: 15px;                /* Space between text and links */
+  }
+
+  .footer ul {
+    padding: 0;
+  }
+
+  .footer ul li {
+    margin: 8px;              /* Reduce spacing between links */
+  }
+}
